@@ -1,5 +1,5 @@
-Home
+## Home
 * [About](about)
 
-Verisons
+## Verisons
 * [Dev](Dev-Phase)
